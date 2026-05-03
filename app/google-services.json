@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "138368479105",
+    "project_id": "ezshop-81736",
+    "storage_bucket": "ezshop-81736.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:138368479105:android:f5538468c06dab81a54280",
+        "android_client_info": {
+          "package_name": "com.ezshop.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYr6b8cWs9592EOix48x9NaEloejUvUkI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

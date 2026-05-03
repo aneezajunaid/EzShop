@@ -1,0 +1,198 @@
+[
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_fragment_explore.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\fragment_explore.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_qty_btn.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_qty_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_address.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_address.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_chip_selected.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_chip_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_cart.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_item_product_row.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\item_product_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_item_review.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\item_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_button_dark.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_button_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_balance_card.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_balance_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_item_banner.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\item_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_checkout.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_item_order.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\item_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.ezshop.app-merged_res-65:/layout_activity_cart.xml.flat",
+        "source": "com.ezshop.app-main-67:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\color_nav_color_selector.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\color\\nav_color_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_promo.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_promo.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_card_rounded.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_card_rounded.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_image_placeholder.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_image_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_color_selected.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_color_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_product_detail.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_product_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_item_product_card.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\item_product_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_nav_color_selector.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\nav_color_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_splash.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_order_history.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_order_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_chip.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_color_unselected.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_color_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout-land_fragment_profile.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout-land\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_topup_btn.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_topup_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_activity_notifications.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\activity_notifications.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\drawable_bg_bottom_nav.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\drawable\\bg_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-merged_res-65:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ltc\\.gradle\\daemon\\8.4\\com.ezshop.app-main-67:\\mipmap-xhdpi\\ic_launcher.xml"
+    }
+]

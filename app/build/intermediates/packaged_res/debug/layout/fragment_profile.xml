@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/bgWhite">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="32dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Profile"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/textPrimary"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="20dp"
+            android:paddingBottom="20dp"/>
+
+        <!-- Avatar Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingBottom="24dp">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/ivAvatar"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:src="@android:drawable/ic_menu_gallery"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:id="@+id/tvName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="User Name"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary"/>
+
+            <TextView
+                android:id="@+id/tvEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="user@email.com"
+                android:textSize="14sp"
+                android:textColor="@color/textSecondary"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Stats Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:orientation="horizontal"
+            android:layout_marginHorizontal="20dp"
+            android:background="@drawable/bg_card_rounded"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical"
+                android:gravity="center">
+                <TextView android:id="@+id/tvOrderCount" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0"
+                    android:textSize="20sp" android:textStyle="bold" android:textColor="@color/textPrimary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Orders" android:textSize="12sp" android:textColor="@color/textSecondary"/>
+            </LinearLayout>
+
+            <View android:layout_width="1dp" android:layout_height="40dp"
+                android:background="@color/divider" android:layout_gravity="center_vertical"/>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical"
+                android:gravity="center">
+                <TextView android:id="@+id/tvWishlistCount" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0"
+                    android:textSize="20sp" android:textStyle="bold" android:textColor="@color/textPrimary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Wishlist" android:textSize="12sp" android:textColor="@color/textSecondary"/>
+            </LinearLayout>
+
+            <View android:layout_width="1dp" android:layout_height="40dp"
+                android:background="@color/divider" android:layout_gravity="center_vertical"/>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+                android:layout_weight="1" android:orientation="vertical"
+                android:gravity="center">
+                <TextView android:id="@+id/tvReviewCount" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0"
+                    android:textSize="20sp" android:textStyle="bold" android:textColor="@color/textPrimary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Reviews" android:textSize="12sp" android:textColor="@color/textSecondary"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Menu Items -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Account" android:textSize="13sp" android:textColor="@color/textSecondary"
+            android:textStyle="bold" android:paddingHorizontal="20dp"
+            android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:id="@+id/menuOrders"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingHorizontal="20dp" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@android:drawable/ic_menu_agenda" android:layout_marginEnd="14dp"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="My Orders" android:textSize="15sp"
+                android:textColor="@color/textPrimary"/>
+            <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                android:src="@android:drawable/ic_media_next" app:tint="@color/textSecondary"/>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="@color/divider" android:layout_marginHorizontal="20dp"/>
+
+        <LinearLayout android:id="@+id/menuAddress"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingHorizontal="20dp" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@android:drawable/ic_menu_mylocation" android:layout_marginEnd="14dp"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="My Address" android:textSize="15sp"
+                android:textColor="@color/textPrimary"/>
+            <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                android:src="@android:drawable/ic_media_next" app:tint="@color/textSecondary"/>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="@color/divider" android:layout_marginHorizontal="20dp"/>
+
+        <LinearLayout android:id="@+id/menuNotifications"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingHorizontal="20dp" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@android:drawable/ic_dialog_info" android:layout_marginEnd="14dp"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Notifications" android:textSize="15sp"
+                android:textColor="@color/textPrimary"/>
+            <ImageView android:layout_width="18dp" android:layout_height="18dp"
+                android:src="@android:drawable/ic_media_next" app:tint="@color/textSecondary"/>
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="8dp"
+            android:background="@color/bgLight" android:layout_marginVertical="12dp"/>
+
+        <LinearLayout android:id="@+id/menuSignOut"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingHorizontal="20dp" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                app:tint="@color/deleteRed"
+                android:layout_marginEnd="14dp"/>
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="Sign Out" android:textSize="15sp"
+                android:textColor="@color/deleteRed"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

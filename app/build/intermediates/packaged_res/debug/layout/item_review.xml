@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="4dp">
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/ivReviewer"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:src="@android:drawable/ic_menu_gallery"
+            android:layout_marginEnd="10dp"/>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvReviewerName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reviewer"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/textPrimary"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView android:layout_width="14dp" android:layout_height="14dp"
+                    android:src="@android:drawable/btn_star_big_on"/>
+                <ImageView android:layout_width="14dp" android:layout_height="14dp"
+                    android:src="@android:drawable/btn_star_big_on"/>
+                <ImageView android:layout_width="14dp" android:layout_height="14dp"
+                    android:src="@android:drawable/btn_star_big_on"/>
+                <ImageView android:layout_width="14dp" android:layout_height="14dp"
+                    android:src="@android:drawable/btn_star_big_on"/>
+                <ImageView android:id="@+id/ivStar5" android:layout_width="14dp" android:layout_height="14dp"
+                    android:src="@android:drawable/btn_star_big_off"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Jan 2022"
+        android:textSize="11sp"
+        android:textColor="@color/textSecondary"
+        android:background="@drawable/bg_chip"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="4dp"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:id="@+id/tvReview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Review text..."
+        android:textSize="13sp"
+        android:textColor="@color/textSecondary"
+        android:lineSpacingExtra="3dp"/>
+
+</LinearLayout>
